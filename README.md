@@ -4,11 +4,11 @@
 
 # One Word From Your Ex
 
-If my ex had to sum me up in a single word, it would be this one. No excuses, no softening — just the word she reached for every time she tried to explain why it never quite worked. It stings because it is true: I was always there, and somehow never really there at all.
+If my ex had to sum me up in a single word, it would be this one. No excuses, no softening. Just the word she reached for every time she tried to explain why it never quite worked. It stings because it is true. I was always there, and somehow never really there at all. I was elsewhere.
 
-> unavailable
+> elsewhere
 
-**Character count:** 11
+**Character count:** 9
 
 ## How to run
 

@@ -7,7 +7,7 @@ the word my ex would use to describe me.
 
 import os
 
-ENTRY_WORD = "unavailable"
+ENTRY_WORD = "elsewhere"
 
 
 def main() -> None:
